@@ -1,0 +1,43 @@
+html {
+    font-family: "Kiwi Maru", serif;
+}
+
+.profile {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 2em;
+    row-gap: 0.5em;
+}
+
+.profile dt {
+    font-weight: bold;
+}
+
+.profile dd {
+    margin: 0;
+}
+
+body {
+    max-width: 700px;
+    margin: 0 auto;          /* 中央寄せ */
+    padding: 40px 20px;
+    font-family: sans-serif;
+    line-height: 1.7;        /* 行間 */
+    color: #333;
+    background: #fafafa;
+}
+
+h2 {
+    margin-top: 48px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #4a7dbd;  /* アクセント色 */
+}
+
+a {
+    color: #4a7dbd;
+}
+
+.icon {
+    width: 200px;
+    height: 200px;
+}
